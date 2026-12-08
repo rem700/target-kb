@@ -76,7 +76,7 @@ nav:
 
 plugins:
   - search:
-      lang: [ru, en]
+      lang: [ru, en, de, es]
   - i18n:
       docs_structure: folder
       reconfigure_material: true
@@ -108,6 +108,28 @@ plugins:
             Рост и анализ: Зростання та аналіз
             Практика: Практика
             Правила: Правила
+        - locale: de
+          name: Deutsch
+          build: true
+          site_name: Wissensbasis Targeting-Werbung
+          site_description: Werbung auf Instagram, Facebook und TikTok einfach erklärt — eine Wissensbasis 2026 für Einsteiger
+          nav_translations:
+            Старт: Einstieg
+            Запуск рекламы: Werbung starten
+            Рост и анализ: Wachstum und Analyse
+            Практика: Praxis
+            Правила: Regeln
+        - locale: es
+          name: Español
+          build: true
+          site_name: Base de conocimiento de publicidad segmentada
+          site_description: Publicidad en Instagram, Facebook y TikTok explicada de forma sencilla — base de conocimiento 2026 para principiantes
+          nav_translations:
+            Старт: Primeros pasos
+            Запуск рекламы: Lanzar anuncios
+            Рост и анализ: Crecimiento y análisis
+            Практика: Práctica
+            Правила: Normas
   - git-revision-date-localized:
       type: date
       fallback_to_build_date: true

@@ -16,8 +16,8 @@ class _Loader(yaml.SafeLoader):
 _Loader.add_multi_constructor("tag:yaml.org,2002:python/", lambda loader, suffix, node: None)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-LANGS = ["ru", "en", "uk"]
-CHECKED = {"ru": "Проверено:", "en": "Checked:", "uk": "Перевірено:"}
+LANGS = ["ru", "en", "uk", "de", "es"]
+CHECKED = {"ru": "Проверено:", "en": "Checked:", "uk": "Перевірено:", "de": "Geprüft:", "es": "Revisado:"}
 
 
 def nav_files(items):

@@ -4,7 +4,7 @@ A beginner-friendly knowledge base about targeted social media ads (Meta: Facebo
 
 **Live site:** https://rem700.github.io/target-kb/
 
-Built with MkDocs Material. Three languages: Russian (default), English (`/en/`), Ukrainian (`/uk/`).
+Built with MkDocs Material. Five languages: Russian (default), English (`/en/`), Ukrainian (`/uk/`), German (`/de/`), Spanish (`/es/`).
 
 ## Sections
 - **Getting started:** basics and numbers, glossary, interface names (EN/RU/UK/HU), choosing a platform, setting up from scratch, payment/invoices/taxes
@@ -21,23 +21,25 @@ Every page ends with a **Sources** list and a "Checked" date. Abbreviations (CPM
 docs/ru/   — Russian version (main)
 docs/en/   — English
 docs/uk/   — Ukrainian
+docs/de/   — German
+docs/es/   — Spanish
 mkdocs.yml — site settings
 .github/workflows/deploy.yml — automatic publishing to GitHub Pages
 ```
-File names are the same in all three folders, so the language switcher opens the same page in another language.
+File names are the same in all language folders, so the language switcher opens the same page in another language.
 
 ## Publishing
 Every push to `main` rebuilds and publishes the site automatically (1–2 minutes). Progress is visible in the Actions tab. GitHub Pages source is set to **GitHub Actions** (Settings → Pages).
 
 ## How to add content
-- **Edit a page:** change the `.md` file in `docs/ru/`, then make the same change in `docs/en/` and `docs/uk/`.
-- **New page:** create a file with the same name in all three folders (e.g. `google-ads.md`) and add it to the `nav` section in `mkdocs.yml` (menu groups are translated via `nav_translations`). The `# Heading` on the first line becomes the menu title. End the page with a `## Sources` list, a "Checked" date and the tooltip include line, e.g. `--8<-- "abbr-en.md"` (tooltip texts live in `includes/`).
+- **Edit a page:** change the `.md` file in `docs/ru/`, then make the same change in `docs/en/`, `docs/uk/`, `docs/de/` and `docs/es/`.
+- **New page:** create a file with the same name in all language folders (e.g. `google-ads.md`) and add it to the `nav` section in `mkdocs.yml` (menu groups are translated via `nav_translations`). The `# Heading` on the first line becomes the menu title. End the page with a `## Sources` list, a "Checked" date and the tooltip include line, e.g. `--8<-- "abbr-en.md"` (tooltip texts live in `includes/`).
 - **No translation yet?** Put the file only in `docs/ru/`: other languages will show the Russian version in its place.
 - **Platform changes** go to `99-changelog.md`, newest at the top.
 - **Reliability tags:** (official) — from the platform's own help or blog; (practice) — specialists' experience, not confirmed by the platform; (own test).
 
 ## Automatic checks
-- **On every push** (`deploy.yml`): `scripts/check_structure.py` verifies that all three languages have the same pages, every page is in the nav and has a "Checked" date and the tooltip include; then `mkdocs build --strict` fails on broken internal links.
+- **On every push** (`deploy.yml`): `scripts/check_structure.py` verifies that all languages have the same pages, every page is in the nav and has a "Checked" date and the tooltip include; then `mkdocs build --strict` fails on broken internal links.
 - **Every Monday** (`links.yml`): external links are checked; if any are broken, a GitHub issue is opened.
 
 ## Other site features
@@ -51,7 +53,7 @@ Every push to `main` rebuilds and publishes the site automatically (1–2 minute
 - Home pages also set `seo_title:` for a keyword-rich `<title>`.
 - `hooks/seo.py` makes hreflang links absolute, adds `x-default` (Russian) and adds JSON-LD (`WebSite`, `TechArticle`, `BreadcrumbList`).
 - `overrides/main.html` adds Open Graph / Twitter tags with `og:locale` and a per-language preview image from `overrides/assets/og/`.
-- The sitemap (`sitemap.xml`) is built automatically with all three languages.
+- The sitemap (`sitemap.xml`) is built automatically with all languages.
 
 ## Local preview
 ```
