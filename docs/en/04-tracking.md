@@ -18,6 +18,8 @@ Same with the ad robot. If it can't see which of the people who saw the ad actua
 
 Why both? Browsers lose some information: iPhones limit tracking, many people use ad blockers, and in Europe people can refuse cookies. Pixel and CAPI together see much more. WordPress sites have ready-made plugins (Meta's official one, Stape, PixelYourSite).
 
+The pixel setting "Measure conversions on customer devices" (since November 2026) is not active for people in the EU and UK, so it doesn't affect ads in Hungary. (official)
+
 !!! warning "So nothing gets counted twice"
     If both the pixel and the server report a purchase, Meta needs to know it's one purchase. For that, both messages must carry the same event number (`event_id`). Plugins usually handle this, but it's worth checking.
 
@@ -73,7 +75,8 @@ Simple ways to check whether ads work:
 - [Jon Loomer — How Meta Ads attribution works in 2026](https://www.jonloomer.com/meta-ads-attribution-2026/)
 - [Dataslayer — attribution window changes, January 2026](https://www.dataslayer.ai/blog/meta-ads-attribution-window-removed-january-2026)
 - [Digital Applied — click-through attribution change 2026](https://www.digitalapplied.com/blog/meta-ads-click-through-attribution-change-2026-what-changed)
+- [Meta Business Help — measuring conversions on customer devices](https://www.facebook.com/business/help/4237575203200036)
 
-Checked: November 2026.
+Checked: December 2026.
 
 --8<-- "abbr-en.md"

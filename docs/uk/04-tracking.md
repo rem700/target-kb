@@ -18,6 +18,8 @@ description: "Трекінг реклами Meta: піксель, Conversions AP
 
 Навіщо дві? Браузер втрачає частину інформації: на айфонах відстеження обмежене, у багатьох стоять блокувальники реклами, а в Європі людина може не погодитися на cookie. Піксель і CAPI разом бачать набагато більше. Для сайтів на WordPress є готові плагіни (офіційний від Meta, Stape, PixelYourSite).
 
+Налаштування пікселя «Measure conversions on customer devices» (підрахунок конверсій на пристрої покупця, з листопада 2026) для людей у ЄС і Великій Британії не працює, тож реклами в Угорщині воно не стосується. (офіц.)
+
 !!! warning "Щоб не порахувати двічі"
     Якщо покупку надіслали і піксель, і сервер, Meta має зрозуміти, що це одна покупка. Для цього в обох повідомленнях має бути однаковий номер події (`event_id`). Зазвичай плагіни роблять це самі, але перевірити варто.
 
@@ -73,7 +75,8 @@ utm_source={{site_source_name}}&utm_medium=paid_social&utm_campaign={{campaign.n
 - [Jon Loomer — How Meta Ads attribution works in 2026](https://www.jonloomer.com/meta-ads-attribution-2026/)
 - [Dataslayer — attribution window changes, January 2026](https://www.dataslayer.ai/blog/meta-ads-attribution-window-removed-january-2026)
 - [Digital Applied — click-through attribution change 2026](https://www.digitalapplied.com/blog/meta-ads-click-through-attribution-change-2026-what-changed)
+- [Meta Business Help — measuring conversions on customer devices](https://www.facebook.com/business/help/4237575203200036)
 
-Перевірено: листопад 2026.
+Перевірено: грудень 2026.
 
 --8<-- "abbr-uk.md"

@@ -24,6 +24,8 @@ If Instagram is a shop window, TikTok is a street festival. People came to be en
 
 Since 2026 you can turn the autopilot on piece by piece: for example, let the robot handle the audience but choose placements yourself. (official)
 
+Since October 2026 the upgraded Smart+ is merged with manual setup: you can upload up to 50 creatives to one ad, and the report shows how each one performed. Not everyone has the update yet. (official)
+
 What it needs to work well:
 
 - **5–10 videos** in one ad group (practice);
@@ -93,7 +95,8 @@ TikTok Shop is a store inside the app: people see a product in a video and buy i
 - [Ship24: 10 TikTok Shop markets in Europe](https://www.ship24.com/blog/tiktok-shop-europe-10-markets-one-seller-account)
 - [TikTok: VAT in the EU](https://ads.tiktok.com/help/article/eu-uk-vat?lang=en)
 - [TikTok: automatic payment](https://ads.tiktok.com/help/article/set-up-automatic-payment)
+- [TikTok Help — upgrades to Smart+](https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus)
 
-Checked: November 2026.
+Checked: December 2026.
 
 --8<-- "abbr-en.md"

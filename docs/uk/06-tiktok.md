@@ -24,6 +24,8 @@ description: "Реклама в TikTok у 2026: кабінет і Business Cente
 
 З 2026 року автопілот можна вмикати частинами: наприклад, аудиторію віддати роботу, а місця показу обрати самостійно. (офіц.)
 
+З жовтня 2026 оновлений Smart+ об'єднано з ручним налаштуванням: в одне оголошення можна завантажити до 50 креативів, а у звіті видно, як спрацював кожен. Оновлення доступне поки не всім. (офіц.)
+
 Що потрібно для доброї роботи:
 
 - **5–10 відео** в одній групі (практика);
@@ -93,7 +95,8 @@ TikTok Shop — магазин просто всередині застосун�
 - [Ship24: 10 ринків TikTok Shop у Європі](https://www.ship24.com/blog/tiktok-shop-europe-10-markets-one-seller-account)
 - [TikTok: VAT в ЄС](https://ads.tiktok.com/help/article/eu-uk-vat?lang=en)
 - [TikTok: автоматична оплата](https://ads.tiktok.com/help/article/set-up-automatic-payment)
+- [TikTok Help — upgrades to Smart+](https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus)
 
-Перевірено: листопад 2026.
+Перевірено: грудень 2026.
 
 --8<-- "abbr-uk.md"

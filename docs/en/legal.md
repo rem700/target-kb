@@ -31,6 +31,7 @@ Since October 2025 Meta doesn't run political, electoral or social issue ads in 
 - A link to your privacy policy on the site and in Meta instant forms is mandatory.
 - Leads from forms are personal data. Store them carefully and don't forward them through open chats.
 - Medical data must never reach Meta (see [Restrictions](07-restrictions.md)).
+- Changes to GDPR and cookie rules (the Digital Omnibus package) are being discussed but, as of December 2026, have not been adopted: the current rules apply. (official)
 
 ## Discounts and prices
 EU rules govern how discounts are shown: if you write "−30%", the discount should generally be calculated from the **lowest price in the 30 days** before the promotion, not from an invented "old" price. (practice, EU price indication rules)
@@ -52,7 +53,8 @@ EU rules govern how discounts are shown: if you write "−30%", the discount sho
 - [Meta: ending political ads in the EU](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/)
 - [ContentGrip: Meta branded content rule changes](https://www.contentgrip.com/meta-branded-content-rules-update/)
 - [Kolsquare: influencer ad disclosure](https://www.kolsquare.com/en-gb/blog/the-complete-guide-to-influencer-post-disclosure-uk-rule)
+- [European Parliament — Digital Omnibus, Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package)
 
-Checked: November 2026.
+Checked: December 2026.
 
 --8<-- "abbr-en.md"

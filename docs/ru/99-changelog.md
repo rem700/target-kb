@@ -9,12 +9,19 @@ description: "Журнал изменений рекламы Meta и TikTok 2025
 Пометки: (офиц.) объявила сама платформа; (не подтверждено) сообщают специалисты, официального подтверждения нет.
 
 ## 2026
+- **Ноябрь, Meta.** Обновлённые условия для рекламодателей приостановлены: 5 ноября Meta объявила, что они не вступят в силу 20 ноября. Среди них был пункт, по которому рекламодатель «полностью отвечает» за результат ИИ-функций Meta (правки картинок, фоны, переводы). Новой даты нет, действуют прежние условия. **Что значит:** пока ничего не меняется, но ИИ-правки в рекламе всё равно проверяйте сами, особенно в сфере здоровья. (офиц.)
+- **12 ноября, Meta.** У пикселя появилась настройка «Measure conversions on customer devices» (подсчёт конверсий на устройстве покупателя), она включена по умолчанию. Работает только на сайтах со входом по email или телефону и не действует для людей в ЕС и Великобритании. **Что значит:** для рекламы в Венгрии ничего не меняется. Если крутите рекламу на страны вне ЕС, конверсий в отчётах может стать больше; отключается в Events Manager → пиксель → Настройки. (офиц.)
+- **Ноябрь, ЕС.** Пакет Digital Omnibus (поправки к GDPR и правилам о cookie) пока не принят: Совет ЕС согласовал свою позицию 21 октября, Европарламент ещё не голосовал. **Что значит:** согласие на cookie и правила обработки данных пока прежние. (офиц.)
+- **Конец октября, TikTok.** Квартальные обновления: GMV Max Pro для TikTok Shop, автоматический подбор креативов в Smart+ (Creative Selection), промо-форматы с акциями для кампаний на трафик (до 35 предложений в объявлении). **Что значит:** без TikTok Shop полезнее всего промо-форматы для трафика. (офиц.)
+- **Октябрь, TikTok.** Обновлённый Smart+ объединён с ручной настройкой: цели «Трафик», «Продажи», «Лиды», «Приложения», до 50 креативов в одном объявлении и отчёт по каждому креативу. Доступен пока не всем. **Что значит:** загружайте больше разных роликов и отключайте слабые по отчёту. (офиц.)
+- **Октябрь, Meta** (не подтверждено). К уже идущей рекламе по умолчанию добавляют «просмотр товаров» (product browsing): так пишут рекламодатели, получившие письма, официальной записи нет. **Что значит:** проверьте улучшения креатива Advantage+ и отключите лишнее.
 - **Октябрь, Meta.** По квартальному отчёту Meta средняя цена рекламы за год выросла на 14% в мире и на 23% в США и Канаде. **Что значит:** оценивайте рекламу по цене клиента, а не по CPM. (офиц.)
 - **Октябрь, Meta.** Убрали рекламу-опросы в Facebook.
 - **Сентябрь, Meta.** Колонка «Разнообразие креативов» в Ads Manager (предварительная). Партнёрская реклама доступна в статусах WhatsApp. (практика)
 - **28 сентября, WhatsApp.** Бесплатное окно переписки после рекламы с переходом в WhatsApp увеличено с 72 часов до 7 дней. (офиц.)
 - **Сентябрь, Meta** (не подтверждено). Рекламироваться в Threads можно без аккаунта Instagram. Появилась реклама в прямых эфирах Instagram.
 - **2026, WhatsApp.** Реклама в статусах и продвижение каналов доступны в ЕС. (по сообщениям СМИ)
+- **15 июня, TikTok.** TikTok Shop заработал в Австрии, Бельгии, Нидерландах и Польше, всего 10 стран Европы. Венгрии в списке нет. **Что значит:** в Венгрии продавать через TikTok Shop пока нельзя. (офиц.)
 - **Май, Meta.** Аудитории покупателей с сайта можно хранить до 730 дней. (практика)
 - **Уточнение 11.2026.** Утверждение, что партнёрская реклама обязательна для брендированного контента, не подтвердилось официальными источниками Meta.
 - **Август, Meta.** Убрали место показа в сторис Messenger.
@@ -45,7 +52,14 @@ description: "Журнал изменений рекламы Meta и TikTok 2025
 - [Meta for Developers — removal of detailed targeting exclusions](https://developers.facebook.com/blog/post/2025/01/21/removal-of-detailed-targeting-exclusions/)
 - [Meta — political ads in the EU](https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/)
 - [TikTok — Smart+ updates](https://ads.tiktok.com/business/en/blog/smart-plus-ai-performance-solution)
+- [Search Engine Journal — Meta pauses updated business and ad terms](https://searchenginejournal.com/meta-pauses-updated-business-ad-terms/596493)
+- [Meta Business Help — measuring conversions on customer devices](https://www.facebook.com/business/help/4237575203200036)
+- [European Parliament — Digital Omnibus, Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package)
+- [TikTok — Product Preview Q4 2026](https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26)
+- [TikTok Help — upgrades to Smart+](https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus)
+- [TikTok Newsroom — TikTok Shop expands across Europe](https://newsroom.tiktok.com/tiktok-shop-expands-across-europe?lang=en-150)
+- [ecorpit — Meta Ads Q4 2026 changes](https://ecorpit.com/meta-ads-q4-2026-changes-ai-assistant-mcp/)
 
-Проверено: ноябрь 2026.
+Проверено: декабрь 2026.
 
 --8<-- "abbr-ru.md"
