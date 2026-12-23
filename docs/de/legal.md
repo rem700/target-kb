@@ -32,6 +32,7 @@ Seit Oktober 2025 schaltet Meta in der EU wegen der TTPA-Verordnung keine Anzeig
 - Leads aus Formularen sind personenbezogene Daten. Speichern Sie sie sorgfältig und leiten Sie sie nicht über offene Chats weiter.
 - Medizinische Daten dürfen niemals zu Meta gelangen (siehe [Einschränkungen](07-restrictions.md)).
 - Änderungen an der DSGVO und den Cookie-Regeln (das Paket Digital Omnibus) werden diskutiert, sind aber Stand Dezember 2026 nicht verabschiedet: Es gelten die aktuellen Regeln. (offiziell)
+- Am 9. Dezember 2026 hat das Gericht der EU bestätigt, dass personalisierte Werbung auf Basis von Facebook- und Instagram-Daten in der EU die Einwilligung der Nutzer erfordert (Rechtssache T-8/24). Diese Regel gilt seit Ende 2023, für Werbetreibende ändert sich nichts. (offiziell)
 
 ## Rabatte und Preise
 EU-Regeln legen fest, wie Rabatte angegeben werden: Wenn Sie „−30 %“ schreiben, muss der Rabatt in der Regel vom **niedrigsten Preis der 30 Tage** vor der Aktion berechnet werden, nicht von einem erfundenen „alten“ Preis. (Praxis, EU-Regeln zur Preisangabe)
@@ -54,6 +55,7 @@ EU-Regeln legen fest, wie Rabatte angegeben werden: Wenn Sie „−30 %“ schre
 - [ContentGrip: Meta branded content rule changes](https://www.contentgrip.com/meta-branded-content-rules-update/)
 - [Kolsquare: influencer ad disclosure](https://www.kolsquare.com/en-gb/blog/the-complete-guide-to-influencer-post-disclosure-uk-rule)
 - [European Parliament — Digital Omnibus, Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package)
+- [PPC Land — Meta loses EU court fight over 2023 behavioural ads ban](https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/)
 
 Geprüft: Dezember 2026.
 

@@ -32,6 +32,7 @@ Desde octubre de 2025, Meta no publica anuncios políticos, electorales ni sobre
 - Los leads de los formularios son datos personales. Guárdalos con cuidado y no los reenvíes por chats abiertos.
 - Los datos médicos nunca deben llegar a Meta (ver [Restricciones](07-restrictions.md)).
 - Los cambios en el RGPD y en las normas sobre cookies (el paquete Digital Omnibus) están en debate pero, a diciembre de 2026, no se han aprobado: se aplican las normas actuales. (oficial)
+- El 9 de diciembre de 2026 el Tribunal General de la UE confirmó que la publicidad personalizada basada en datos de Facebook e Instagram en la UE requiere el consentimiento del usuario (asunto T-8/24). Esta norma se aplica desde finales de 2023, así que nada cambia para los anunciantes. (oficial)
 
 ## Descuentos y precios
 Las normas de la UE regulan cómo se muestran los descuentos: si escribes "−30 %", el descuento debe calcularse por lo general a partir del **precio más bajo de los 30 días** anteriores a la promoción, no de un precio "anterior" inventado. (práctica, normas de la UE sobre indicación de precios)
@@ -54,6 +55,7 @@ Las normas de la UE regulan cómo se muestran los descuentos: si escribes "−30
 - [ContentGrip: Meta branded content rule changes](https://www.contentgrip.com/meta-branded-content-rules-update/)
 - [Kolsquare: influencer ad disclosure](https://www.kolsquare.com/en-gb/blog/the-complete-guide-to-influencer-post-disclosure-uk-rule)
 - [European Parliament — Digital Omnibus, Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package)
+- [PPC Land — Meta loses EU court fight over 2023 behavioural ads ban](https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/)
 
 Revisado: diciembre 2026.
 

@@ -32,6 +32,7 @@ Since October 2025 Meta doesn't run political, electoral or social issue ads in 
 - Leads from forms are personal data. Store them carefully and don't forward them through open chats.
 - Medical data must never reach Meta (see [Restrictions](07-restrictions.md)).
 - Changes to GDPR and cookie rules (the Digital Omnibus package) are being discussed but, as of December 2026, have not been adopted: the current rules apply. (official)
+- On 9 December 2026 the EU General Court confirmed that personalised ads based on Facebook and Instagram data in the EU need users' consent (case T-8/24). This rule has applied since late 2023, so nothing changes for advertisers. (official)
 
 ## Discounts and prices
 EU rules govern how discounts are shown: if you write "−30%", the discount should generally be calculated from the **lowest price in the 30 days** before the promotion, not from an invented "old" price. (practice, EU price indication rules)
@@ -54,6 +55,7 @@ EU rules govern how discounts are shown: if you write "−30%", the discount sho
 - [ContentGrip: Meta branded content rule changes](https://www.contentgrip.com/meta-branded-content-rules-update/)
 - [Kolsquare: influencer ad disclosure](https://www.kolsquare.com/en-gb/blog/the-complete-guide-to-influencer-post-disclosure-uk-rule)
 - [European Parliament — Digital Omnibus, Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package)
+- [PPC Land — Meta loses EU court fight over 2023 behavioural ads ban](https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/)
 
 Checked: December 2026.
 

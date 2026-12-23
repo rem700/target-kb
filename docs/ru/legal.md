@@ -32,6 +32,7 @@ description: "Право в рекламе в ЕС: пометка «Партн�
 - Заявки из форм — персональные данные. Храните их аккуратно и не пересылайте по открытым чатам.
 - Медицинские данные никогда не должны попадать в Meta (см. [Ограничения](07-restrictions.md)).
 - Изменения GDPR и правил о cookie (пакет Digital Omnibus) обсуждаются, но на декабрь 2026 не приняты: действуют прежние правила. (офиц.)
+- 9 декабря 2026 Общий суд ЕС подтвердил: персонализированная реклама на данных Facebook и Instagram в ЕС возможна только с согласия пользователя (дело T-8/24). Это правило действует с конца 2023 года, для рекламодателя ничего не меняется. (офиц.)
 
 ## Скидки и цены
 В ЕС действуют правила указания скидок: если вы пишете «−30%», скидка обычно должна считаться от **самой низкой цены за последние 30 дней** до акции, а не от придуманной «старой» цены. (практика, правила ЕС о ценах)
@@ -54,6 +55,7 @@ description: "Право в рекламе в ЕС: пометка «Партн�
 - [ContentGrip: изменения правил брендированного контента Meta](https://www.contentgrip.com/meta-branded-content-rules-update/)
 - [Kolsquare: раскрытие рекламы у блогеров](https://www.kolsquare.com/en-gb/blog/the-complete-guide-to-influencer-post-disclosure-uk-rule)
 - [European Parliament — Digital Omnibus, Legislative Train](https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package)
+- [PPC Land — Meta loses EU court fight over 2023 behavioural ads ban](https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/)
 
 Проверено: декабрь 2026.
 

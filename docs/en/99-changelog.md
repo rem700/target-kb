@@ -9,6 +9,12 @@ Platforms change things all the time, and what worked a year ago may not work no
 Tags: (official) announced by the platform itself; (unconfirmed) reported by specialists, no official confirmation.
 
 ## 2026
+- **16 December, Meta.** According to Meta, during Cyber 5 (26–30 November) the median cost per purchase was 13% lower than in October, while CPM rose 36% and conversion rate 49%. Global data, no EU breakdown. **What it means:** peak season costs more per impression but not necessarily per purchase; judge it by cost per purchase, not CPM. (official)
+- **9 December, EU.** The EU General Court dismissed Meta's case (T-8/24): personalised ads based on Facebook and Instagram data in the EU need users' consent. The court did not rule on "pay or consent". **What it means:** nothing new for advertisers; this rule has applied since late 2023. (official)
+- **3 December, EU.** The European Commission preliminarily found Meta in breach of the DSA for not protecting people from scam ads. Meta must check better who is behind ads; a fine of up to 6% of global turnover is possible. **What it means:** advertiser checks will likely get stricter; complete business verification in advance and keep your account details in order. (official)
+- **2 December, Meta.** Android app campaigns can optimise for 28 days of purchase value instead of 7; iOS is still in testing. **What it means:** only relevant for app ads. (official)
+- **November–December, Meta** (unconfirmed). Detected offers (promo codes and deals Meta finds automatically) can no longer be turned off for a single ad, only for the whole account, in Commerce Manager → Settings → Offer merchandising. **What it means:** if you don't want Meta to show promo codes from your site, turn it off for the whole account.
+- **November, Meta** (unconfirmed). Advertisers report a "Your ad account performance is limited" notice asking them to verify the ad account. **What it means:** if you see it, complete the verification, otherwise delivery may be limited.
 - **November, Meta.** The updated advertiser terms are paused: on 5 November Meta announced they would not take effect on 20 November. They included a clause making advertisers "solely responsible" for the output of Meta's AI features (image edits, backgrounds, translations). No new date has been set; the current terms still apply. **What it means:** nothing changes for now, but still check AI edits in your ads yourself, especially in health. (official)
 - **12 November, Meta.** A new pixel setting, "Measure conversions on customer devices", is on by default. It only works on sites with an email or phone login and is not active for people in the EU and UK. **What it means:** nothing changes for ads in Hungary. Ads aimed at countries outside the EU may show more conversions; turn it off in Events Manager → pixel → Settings. (official)
 - **November, EU.** The Digital Omnibus (changes to GDPR and cookie rules) has not been adopted: the Council agreed its position on 21 October, Parliament has not voted yet. **What it means:** cookie consent and data rules stay as they are. (official)
@@ -59,6 +65,11 @@ Tags: (official) announced by the platform itself; (unconfirmed) reported by spe
 - [TikTok Help — upgrades to Smart+](https://ads.tiktok.com/resources/help/article/about-updates-to-smart-plus)
 - [TikTok Newsroom — TikTok Shop expands across Europe](https://newsroom.tiktok.com/tiktok-shop-expands-across-europe?lang=en-150)
 - [ecorpit — Meta Ads Q4 2026 changes](https://ecorpit.com/meta-ads-q4-2026-changes-ai-assistant-mcp/)
+- [European Commission — preliminary findings on Meta scam ads (IP/26/2670)](https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf)
+- [PPC Land — Meta loses EU court fight over 2023 behavioural ads ban](https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/)
+- [PPC Land — Meta Cyber 5 cost per purchase](https://ppc.land/meta-says-cyber-5-purchases-cost-advertisers-13-less-than-in-october/)
+- [PPC Land — 28-day app value optimisation](https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/)
+- [AdMake — Meta Ads updates, December 2026](https://admakeai.com/blog/meta-ads-updates-december-2026)
 
 Checked: December 2026.
 
