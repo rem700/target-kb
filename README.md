@@ -4,7 +4,7 @@ A beginner-friendly knowledge base about targeted social media ads (Meta: Facebo
 
 **Live site:** https://rem700.github.io/target-kb/
 
-Built with MkDocs Material. Five languages: Russian (default), English (`/en/`), Ukrainian (`/uk/`), German (`/de/`), Spanish (`/es/`).
+Built with MkDocs Material. Six languages: Russian (default), English (`/en/`), Ukrainian (`/uk/`), German (`/de/`), Spanish (`/es/`), Czech (`/cs/`).
 
 ## Sections
 - **Getting started:** basics and numbers, glossary, interface names (EN/RU/UK/HU), choosing a platform, setting up from scratch, payment/invoices/taxes
@@ -23,6 +23,7 @@ docs/en/   — English
 docs/uk/   — Ukrainian
 docs/de/   — German
 docs/es/   — Spanish
+docs/cs/   — Czech
 mkdocs.yml — site settings
 .github/workflows/deploy.yml — automatic publishing to GitHub Pages
 ```
@@ -32,7 +33,7 @@ File names are the same in all language folders, so the language switcher opens 
 Every push to `main` rebuilds and publishes the site automatically (1–2 minutes). Progress is visible in the Actions tab. GitHub Pages source is set to **GitHub Actions** (Settings → Pages).
 
 ## How to add content
-- **Edit a page:** change the `.md` file in `docs/ru/`, then make the same change in `docs/en/`, `docs/uk/`, `docs/de/` and `docs/es/`.
+- **Edit a page:** change the `.md` file in `docs/ru/`, then make the same change in `docs/en/`, `docs/uk/`, `docs/de/`, `docs/es/` and `docs/cs/`.
 - **New page:** create a file with the same name in all language folders (e.g. `google-ads.md`) and add it to the `nav` section in `mkdocs.yml` (menu groups are translated via `nav_translations`). The `# Heading` on the first line becomes the menu title. End the page with a `## Sources` list, a "Checked" date and the tooltip include line, e.g. `--8<-- "abbr-en.md"` (tooltip texts live in `includes/`).
 - **No translation yet?** Put the file only in `docs/ru/`: other languages will show the Russian version in its place.
 - **Platform changes** go to `99-changelog.md`, newest at the top.

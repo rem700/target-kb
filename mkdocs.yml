@@ -130,6 +130,17 @@ plugins:
             Рост и анализ: Crecimiento y análisis
             Практика: Práctica
             Правила: Normas
+        - locale: cs
+          name: Čeština
+          build: true
+          site_name: Znalostní báze cílené reklamy
+          site_description: Reklama na Instagramu, Facebooku a TikToku jednoduše — znalostní báze 2026 pro začátečníky
+          nav_translations:
+            Старт: Začínáme
+            Запуск рекламы: Spuštění reklamy
+            Рост и анализ: Růst a analýza
+            Практика: Praxe
+            Правила: Pravidla
   - git-revision-date-localized:
       type: date
       fallback_to_build_date: true

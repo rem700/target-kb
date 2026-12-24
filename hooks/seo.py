@@ -4,12 +4,12 @@ import re
 from urllib.parse import urljoin
 
 ALT = re.compile(r'<link rel="alternate" href="([^"]+)" hreflang="([a-z-]+)">')
-LANG_ROOT = {"ru": "", "en": "en/", "uk": "uk/", "de": "de/", "es": "es/"}
+LANG_ROOT = {"ru": "", "en": "en/", "uk": "uk/", "de": "de/", "es": "es/", "cs": "cs/"}
 
 
 def _lang(page):
     url = page.url or ""
-    for code in ("en", "uk", "de", "es"):
+    for code in ("en", "uk", "de", "es", "cs"):
         if url == f"{code}/" or url.startswith(f"{code}/"):
             return code
     return "ru"
